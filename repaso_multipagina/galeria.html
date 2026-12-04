@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería - Spider-Man</title>
+    <style>
+        body {
+            background-color: #0b132b;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        ul.menu {
+            list-style-type: none;
+            background-color: #d90429;
+            padding: 15px;
+            border-radius: 10px;
+            max-width: 650px;
+            margin: 0 auto 30px auto;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+        ul.menu li {
+            display: inline;
+            margin: 0 20px;
+        }
+        ul.menu a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        ul.menu a:hover {
+            color: #ffd166;
+        }
+        .contenedor {
+            background-color: #1c2541;
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #d90429;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+        }
+        h1 {
+            color: #ef233c;
+            font-size: 36px;
+            margin-top: 0;
+        }
+        .fotos img {
+            width: 420px;
+            max-width: 100%;
+            margin: 15px;
+            border-radius: 12px;
+            border: 3px solid #ffffff;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.7);
+            vertical-align: middle;
+        }
+        .boton-volver {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #d90429;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .boton-volver:hover {
+            background-color: #ef233c;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="info.html">Datos Curiosos</a></li>
+    </ul>
+
+    <div class="contenedor">
+        <h1>Galería de Spider-Man</h1>
+
+        <div class="fotos">
+            <img src="traje.jpg" onerror="this.onerror=null; this.src='traje.png';" alt="Traje de Spider-Man" width="420">
+            <img src="columpiandose.gif" alt="Spider-Man columpiándose" width="420">
+        </div>
+
+        <a class="boton-volver" href="index.html">Volver al Inicio</a>
+    </div>
+
+</body>
+</html>
